@@ -3,7 +3,9 @@
 
 **File** > **Import** > **General** > **Existing Projects into Workspace** > browse to locate the newly extracted "mobilitytestbed-*" folder as a **root directory** > make sure that both projects ( **mobilitytestbed** and **mobilitytestbedvisio**) are found and checked > click **Finish**
 
-* Create a new folder called "experiments" in the "mobilitytestbed-*/mobilitytestbedvisio/" directory.
-* Download the basic "[Dublin, 5 vehicles](https://www.dropbox.com/s/l6fz1mfaa5gzto8/dublin_5_drivers.zip)" benchmark from our [Benchmarks](https://github.com/agents4its/mobilitytestbed/wiki/Benchmarks) page. Extract the ... Feel free to download and use other benchmarks as well - each of them contains different on-demand traffic scenario.
+* Create a new folder called **experiments** in your "mobilitytestbed-*/mobilitytestbedvisio/" directory.
+* Download the basic "Dublin, 5 vehicles" benchmark from our [Benchmarks](https://github.com/agents4its/mobilitytestbed/wiki/Benchmarks) page. Extract the **dublin_5_drivers** folder within to your newly created **experiments** folder. Feel free to download and use other benchmarks as well - each of them contains different on-demand traffic scenario.
 
-* TODO
+* Now you should be ready to use the testbed. To try if everything is installed correctly, use the Project Explorer of Eclipse to locate the **Main.java** file among the sources of **mobilitytestbedvisio** project (not the "mobilitytestbed" one!), open it (double click) and run it (Ctrl+F11).
+
+* Learn how to conduct experiments and implement your own algorithms on the [other pages of this User's Guide](https://github.com/agents4its/mobilitytestbed/wiki/_pages).
