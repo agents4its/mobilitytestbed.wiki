@@ -1,3 +1,4 @@
+<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot3.jpg" width="250" align="right" />
 * [Publications](https://github.com/agents4its/mobilitytestbed/wiki/Publications)
 * [System Requirements](https://github.com/agents4its/mobilitytestbed/wiki/System-Requirements)
 * [User's Guide 1: Installation](https://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-1.-Installation)
