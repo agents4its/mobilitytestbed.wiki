@@ -1,1 +1,1 @@
-TODO
+* M. Jakob, M. Čertický, [Simulation Testbed for the Accelerated Development of Autonomic Mobility Systems](http://breakk.no-ip.org/files/publications/arts2013.pdf). In proceedings of 1st International Systems Competition on Autonomic Features and Technologies for Road Traffic Flow Modelling and Control Systems, 2013.
