@@ -14,7 +14,7 @@ The **MobilityTestbed** is an interaction-rich simulation model designed to test
 The testbed is built on top of the [AgentPolis](http://agentpolis.com/) platform.
 
 ## Releases
-You can download the most recent stable version of the testbed on the [Releases](https://github.com/agents4its/mobilitytestbed/releases) page. You also need at least one benchmark scenario - these can be downloaded from the [Benchmarks](https://github.com/agents4its/mobilitytestbed/wiki/Benchmarks) page.
+You can download the most recent stable version of the testbed on the [Releases](https://github.com/agents4its/mobilitytestbed/releases) page. You also need at least one benchmark scenario. These can be downloaded from the [Benchmarks](https://github.com/agents4its/mobilitytestbed/wiki/Benchmarks) page.
 
 ## Contact Us
 Mobility Testbed is developed by the [Agent Technology Center (ATG)](http://agents.fel.cvut.cz/projects/agents4its), Department of Computer Science of Czech Technical University in Prague. 
