@@ -1,4 +1,4 @@
-<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot2.png" width="250" align="right" />
+<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot1.jpg" width="250" align="right" />
 * [Publications](https://github.com/agents4its/mobilitytestbed/wiki/Publications)
 * [System Requirements](https://github.com/agents4its/mobilitytestbed/wiki/System-Requirements)
 * [User's Guide 1: Installation](https://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-1.-Installation)
@@ -7,10 +7,12 @@
 * [User's Guide 4: Implementing your own Algorithm (decentralized)](https://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-4.-Implementing-your-own-Algorithm-(decentralized))
 
 ## About
-<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot1.jpg" width="250" align="right" />
-Welcome! **MobilityTestbed** is an interaction-rich simulation model designed to test and **evaluate** various **DARP algorithms** (Dial-A-Ride Problem) or other, central or decentralized, coordination or resource-allocation mechanisms within on-demand transportation systems. The testbed is built on top of the [AgentPolis](http://agentpolis.com/) platform.
+<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot2.png" width="250" align="right" />
+The **MobilityTestbed** is an interaction-rich simulation model designed to test and **evaluate** various **DARP algorithms** (Dial-A-Ride Problem) or other, central or decentralized, coordination or resource-allocation mechanisms within on-demand transportation systems. 
 
-## Contacts
+The testbed is built on top of the [AgentPolis](http://agentpolis.com/) platform.
+
+## Contact Us
 Mobility Testbed is developed by the [Agent Technology Center (ATG)](http://agents.fel.cvut.cz/projects/agents4its), Department of Computer Science of Czech Technical University in Prague. 
 
 * Michal Certicky: certicky@agents.fel.cvut.cz, http://breakk.no-ip.org/
