@@ -8,4 +8,6 @@
 
 * Now you should be ready to use the testbed. To try if everything is installed correctly, use the Project Explorer of Eclipse to locate the **Main.java** file among the sources of **mobilitytestbedvisio** project (not the "mobilitytestbed" one!), open it (double click) and run it (Ctrl+F11).
 
-* Learn how to conduct experiments and implement your own algorithms on the [other pages of this User's Guide](https://github.com/agents4its/mobilitytestbed/wiki/_pages).
+***
+
+Learn how to conduct experiments in the [User's Guide part 2](http://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-2.-Conducting-an-Experiment).
