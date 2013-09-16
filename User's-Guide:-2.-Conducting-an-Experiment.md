@@ -10,7 +10,7 @@ By default, the testbed will run a simulation of a small benchmark scenario ( **
 You will learn how to implement your own algorithms in following parts of this User's Guide.
 
 ***
-### Necessary Settings
+### Important Settings
 [ [[https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide2.png|frame|float|align=right|width=250px]] ](https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide2.png)
 
 * To **switch the algorithm** to a **decentralized** one, you simply need to locate a 
@@ -33,11 +33,46 @@ You will learn how to implement your own algorithms in following parts of this U
 
 ***
 ### Simulation Results
-* After the simulation, the testbed also computes various aggregated metrics and saves them in the **result_simulation_report.txt** file in the **mobilitytestbed/experiments/your_benchmark_name/results/0/** folder. It contains the information such as average passenger travel/wait time, total distance driven, algorithm's computation times, CO2 emissions, etc.
+* After the simulation, the testbed also computes various aggregated metrics and saves them in the **result_simulation_report.txt** file in the **mobilitytestbed/experiments/your_benchmark_name/results/0/** folder. It contains the information such as average passenger travel/wait time, total distance driven, algorithm's computation times, CO2 emissions, etc. The simulation report looks like this:
+```
+------ Simulation result -----------
+Average passenger travel time (on-board) is :00:20:32
+Max passenger travel time (on-board) is :07:55:51
+Median passenger travel time (on-board) is :00:19:04
+Average passenger ride time (on-board) is :00:15:03
+Max passenger ride time (on-board) is :07:29:15
+Median passenger ride time (on-board) is :00:13:37
+Average passenger wait time is :00:05:28
+Max passenger wait time is :03:20:47
+Median passenger wait time is :00:04:46
+Total vehicle distance driven (in kilometers):6440.6302740258425
+Total values of CO2 [gram]:1004785.9950468318
+Total values of CO [gram]:1275912.2064406131
+Total values of NOx [gram]:246717.91363082107
+Total values of PM10 [gram]:169853.74636538292
+Total values of SOx [gram]:446848.52044731117
+Total values of fuel [Liter] :450.0449994349306
+Alg. real time :03:18:38
+Simulation real time :03:24:15
+```
 
 ***
-### Running the simulation from commandline
 
-***
-### Alternative configurations
+### Scenario Settings
+In addition to the simulation settings mentioned above, you can also configure individual benchmark scenarios by changing the values inside the **config/config.groovy** and **config/scenario.groovy** files under the benchmark folder. 
+
+The **scenario.groovy** file contains, among others, these settings:
+* **darpResultFileName**: specifies the name of the results file that should be generated (default: "simulation_report")
+* **createVisualizations**: allows you to enable or disable the KML/KML visualization generation (default: true)
+* **driverPopulationPath, passengerPopulationPath, vehicledatamodelPath**: contains the path to JSON files containing the passenger population wit requests, drivers and vehicles (defaults are specific for each benchmark)
+
+The **config.groovy** file contains the following settings:
+* **map**: Path to OSM file containing the road network (default is specific for each benchmark).
+* **showVisio**: Enables or disables the runtime visualization of road network for debugging purposes (default: false).
+* **showEventViewer**: Enables or disables the runtime visualization of events happening within the simulation (default: false).
+
+
+
+
+
 
