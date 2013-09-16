@@ -73,7 +73,7 @@ The **config.groovy** file contains the following settings:
 
 ***
 
-Learn how to implement your own centralized (DARP) algorithm in [User's Guide part 3](http://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-3.-Implementing-your-own-Algorithm-(centralized) or decentralized coordination algorithm in [User's Guide part 4](http://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-4.-Implementing-your-own-Algorithm-(decentralized).
+Learn how to implement your own centralized (DARP) algorithm in [User's Guide part 3](http://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-3.-Implementing-your-own-Algorithm-(centralized)) or decentralized coordination algorithm in [User's Guide part 4](http://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-4.-Implementing-your-own-Algorithm-(decentralized)).
 
 
 
