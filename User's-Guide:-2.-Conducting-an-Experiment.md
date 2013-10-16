@@ -1,4 +1,4 @@
-After performing the steps from [User's Guide part 1](https://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-1.-Installation), you should have two projects ( **mobilitytestbed** and **mobilitytestbedvisio** ) imported into Eclipse and at least one benchmark scenario extracted in the **experiments** folder.
+After performing the steps from [User's Guide part 1](https://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-1.-Installation), you should have two projects ( **mobilitytestbed**, **mobilitytestbedvisio** and **kmlexporter** ) imported into Eclipse and at least one benchmark scenario extracted in the **experiments** folder.
 
 ***
 ### Running the simulation from Eclipse
