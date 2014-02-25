@@ -8,7 +8,7 @@
 * [Benchmarks](https://github.com/agents4its/mobilitytestbed/wiki/Benchmarks)
 
 ## About
-<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot1.jpg" width="250" align="right" />
+<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot1.jpg" width="230" align="right" />
 <!--<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot2.png" width="250" align="right" />-->
 The **MobilityTestbed** is an interaction-rich simulation model designed to test and **evaluate** various **DARP algorithms** (Dial-A-Ride Problem) or other, central or decentralized, coordination or resource-allocation mechanisms within on-demand transportation systems. 
 
