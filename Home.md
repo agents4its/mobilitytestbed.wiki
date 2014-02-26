@@ -18,14 +18,11 @@ The testbed is built on top of the [AgentPolis](http://agentpolis.com/) platform
 You can download the most recent stable version of the testbed on the [Releases](https://github.com/agents4its/mobilitytestbed/releases) page. You also need at least one benchmark scenario. These can be downloaded from the [Benchmarks](https://github.com/agents4its/mobilitytestbed/wiki/Benchmarks) page.
 
 ## Contact Us
-The contact information is temporarily removed, due to an ongoing double blind review process.
-<!--
 <img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/atg.png" width="250" align="right" />
 Mobility Testbed is developed by the [Agent Technology Center (ATG)](http://agents.fel.cvut.cz/projects/agents4its), Department of Computer Science of Czech Technical University in Prague. 
 
 * Michal Certicky: certicky@agents.fel.cvut.cz, http://breakk.no-ip.org/
 * Michal Jakob: jakob@agents.fel.cvut.cz, http://michaljakob.net/
--->
 
 
 [![githalytics.com alpha](https://cruel-carlota.pagodabox.com/5456c0d15d48f5f2e414a43d0fabd236 "githalytics.com")](http://githalytics.com/agents4its/mobilitytestbed)
