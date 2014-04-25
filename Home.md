@@ -21,7 +21,7 @@ You can download the most recent stable version of the testbed on the [Releases]
 <img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/atg.png" width="250" align="right" />
 Mobility Testbed is developed by the [Agent Technology Center (ATG)](http://agents.fel.cvut.cz/projects/agents4its), Department of Computer Science of Czech Technical University in Prague. 
 
-* Michal Certicky: certicky@agents.fel.cvut.cz, http://breakk.no-ip.org/
+* Michal Certicky: certicky@agents.fel.cvut.cz, http://agents.fel.cvut.cz/~certicky/
 * Michal Jakob: jakob@agents.fel.cvut.cz, http://michaljakob.net/
 
 
