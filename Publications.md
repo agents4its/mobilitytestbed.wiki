@@ -2,5 +2,4 @@
 * M. Čertický, M. Jakob, R. Píbil, Z. Moler. [Agent-based Simulation Testbed for On-demand Mobility Services](http://agents.fel.cvut.cz/~certicky/files/publications/ABMTRANS_16_Certicky.pdf). In proceedings of the 3rd International Workshop on Agent-based Mobility, Traffic and Transportation Models, Methodologies and Applications (ABMTRANS). 2014.
 * M. Jakob, M. Čertický, Z. Moler. [Simulation Testbed for the Accelerated Development of Autonomic Mobility Systems](http://agents.fel.cvut.cz/~certicky/files/publications/arts2013.pdf). In postproceedings of 1st International Systems Competition on Autonomic Features and Technologies for Road Traffic Flow Modelling and Control Systems. 2013.
 
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/5456c0d15d48f5f2e414a43d0fabd236 "githalytics.com")](http://githalytics.com/agents4its/mobilitytestbed)
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/7a60325d9c1f80a0d1ce46e584ac6482 "githalytics.com")](http://githalytics.com/agents4its/mobilitytestbed)
+[![Analytics](https://ga-beacon.appspot.com/UA-1173979-12/mobilitytestbed/wiki/publications?pixel)](https://github.com/igrigorik/ga-beacon)
