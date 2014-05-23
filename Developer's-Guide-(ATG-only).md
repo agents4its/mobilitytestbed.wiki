@@ -1,0 +1,2 @@
+This developer's guide is intended for contributors from Agent Technology Center, Czech Technical University in Prague. 
+* Link: [Developer's Guide Document](https://docs.google.com/a/cs.felk.cvut.cz/document/d/164d8fW7ridOrDyWr7Ke0AcahdSDGg93GLKSMPWx1u_4/edit?usp=sharing)
