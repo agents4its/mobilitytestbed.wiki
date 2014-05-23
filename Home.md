@@ -1,11 +1,8 @@
 ## About
+<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot1.jpg" width="230" align="right" />
 The **MobilityTestbed** is an interaction-rich simulation model designed to test and **evaluate** various **DARP algorithms** (Dial-A-Ride Problem) or other, central or decentralized, coordination or resource-allocation mechanisms within on-demand transportation systems. 
 
 The testbed is built on top of the [AgentPolis](http://agentpolis.com/) platform.
-
-## Demo Video
-[<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/video.png" width="375" />](https://drive.google.com/file/d/0B7eVloLJJjtbTHI1VlpaM2xZYVE/edit?usp=sharing)
-<img src="https://raw.github.com/agents4its/mobilitytestbed/screenshots/screenshot1.jpg" width="230" align="right" />
 
 ## Releases
 You can download the most recent stable version of the testbed on the [Releases](https://github.com/agents4its/mobilitytestbed/releases) page. You also need at least one benchmark scenario. These can be downloaded from the [Benchmarks](https://github.com/agents4its/mobilitytestbed/wiki/Benchmarks) page.
