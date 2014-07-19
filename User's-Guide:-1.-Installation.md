@@ -1,4 +1,4 @@
-* Download the [newest release](https://github.com/agents4its/mobilitytestbed/releases/) of the testbed and extract it on your hard drive. The download may take a while, since the archives are something under 100MB in size. The archive should contain a folder named "mobilitytestbed-*".
+* Download the [newest release](https://github.com/agents4its/mobilitytestbed/releases/) of the testbed and extract it on your hard drive. The download may take a while, since the archives are something under 100MB in size. The archive should contain a folder named "mobilitytestbed-*". (Note: We recommend storing the source codes of the testbed outside of your Eclipse workspace.)
 * Import the extracted testbed into your [Eclipse](http://www.eclipse.org/downloads/) workspace: 
 
 **File** > **Import** > **General** > **Existing Projects into Workspace** > browse to locate the newly extracted "mobilitytestbed-\*" folder as a **root directory** > make sure that all six projects ( **CentralizedExample**, **DecentralizedExample**, **mobilitytestbed**, **mobilitytestanalyzer**, **mobilitytestbeddbtokmlexporter** and **mobilitytestbedgenerators**) are found and checked > click **Finish**
