@@ -63,14 +63,9 @@ Simulation real time :03:24:15
 In addition to the simulation settings mentioned above, you can also configure individual benchmark scenarios by changing the values inside the **config/config.groovy** and **config/scenario.groovy** files under the benchmark folder. 
 
 The **scenario.groovy** file contains, among others, these settings:
-* **darpResultFileName**: specifies the name of the results file that should be generated (default: "simulation_report")
+* **darpResultFileName**: specifies the name of the results file that should be generated (usually  "simulation_report" or "darp_simulation_report")
 * **createVisualizations**: allows you to enable or disable the KML/KML visualization generation (default: true)
 * **driverPopulationPath, passengerPopulationPath, vehicledatamodelPath**: contains the path to JSON files containing the passenger population wit requests, drivers and vehicles (defaults are specific for each benchmark)
-
-The **config.groovy** file contains the following settings:
-* **map**: Path to OSM file containing the road network (default is specific for each benchmark).
-* **showVisio**: Enables or disables the runtime visualization of road network for debugging purposes (default: false).
-* **showEventViewer**: Enables or disables the runtime visualization of events happening within the simulation (default: false).
 
 ***
 
