@@ -13,9 +13,10 @@ You will learn how to implement your own control mechanisms in following parts o
 ### Important Settings
 [ [[https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide2.png|frame|float|align=right|width=250px]] ](https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide2.png)
 
-* To **switch the algorithm** to a **decentralized** one, you simply need to locate a 
-`static boolean CENTRALIZED = true;` line within the Main.java file and change the value to `false`.
-* To **change the benchmark** scenario, locate the `static String BENCHMARK_DIR = "experiments/hague_20_drivers";` line and set the path to some other directory containing the benchmark that you want to use.
+* To **change the location of benchmark packages**, find the `private static String experimentsPath` variable and point it to any location on your filesystem.
+* To **switch the benchmark** scenario, locate the `static String BENCHMARK_DIR = experimentsPath + "hague_20_drivers";` line and set the path to some other directory containing the benchmark that you want to use. 
+* To **use** the **decentralized** control mechanism instead, you need to locate and 
+run the Main.java class within the DecentralizedExample project.
 
 ***
 ### Viewing the Visualizations
