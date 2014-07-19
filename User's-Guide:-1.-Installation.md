@@ -6,7 +6,7 @@
 * Create a new folder called **experiments** in your "/mobilitytestbed-*/" directory.
 * Download the basic "The Hague, 20 vehicles" benchmark from our [Benchmarks](https://github.com/agents4its/mobilitytestbed/wiki/Benchmarks) page. Extract the **hague_20_drivers** folder within to your newly created **experiments** folder. Feel free to download and use other benchmarks as well - each of them contains different on-demand traffic scenario.
 
-* Now you should be ready to use the testbed. To try if everything is installed correctly, use the Project Explorer of Eclipse to locate the **Main.java** file among the sources of **CentralizedExample** project (it's in the "cz.agents.agentpolis.darptestbedvisio" package), open it (double click) and run it (Ctrl+F11).
+* Now you should be ready to use the testbed. To try if everything is installed correctly, use the Project Explorer of Eclipse to locate the **Main.java** file among the sources of **CentralizedExample** project (it's in the "cz.agents.agentpolis.darptestbedvisio" package), open it (double click) and run it as Java application (Ctrl+F11).
 
 ***
 
