@@ -24,11 +24,10 @@ run the Main.java class within the DecentralizedExample project.
 * Once the simulation is finished, the testbed should generate a collection of KML and KMZ files in the **mobilitytestbed/experiments/your_benchmark_name/results/0/visualizations** folder (where "your_benchmark_name" is substituted by the name of whatever benchmark you are using).
 
 * Now you should open **Google Earth** and drag-and-drop all those generated files to it.
-* Once the KML and KMZ files are loaded into Google Earth, you need to take a look at the top left corner of the window. There are **two time sliders** (take a look at the images below). You need to **drag the left slider** just next to the right one, so that they connect. Now you can either **click the Play** button above them to animate the simulation run or adjust the right slider to control the visualization time manually.
+* Then you can either **click the Play** button in the top-left corner to animate the simulation run or adjust the time slider to control the visualization time manually.
 * You can also enable or disable loaded layers using the checkboxes in the "Places" section on the left side of Google Earth window.
 
 [ [[https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide4.png|frame|float|align=left|height=150px]] ](https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide4.png)
-[ [[https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide5.png|frame|float|align=left|height=150px]] ](https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide5.png)
 [ [[https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide6.png|frame|float|align=left|height=150px]] ](https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide6.png)
 
 
