@@ -1,4 +1,4 @@
-### For Version 1.3 and newer:
+### For version 1.3, 2.0 and newer:
 * **The Hague:** 20 drivers; 100 requests; time distribution with peak/off-peak hours; spatial distribution based on city center locations; announced 30 minutes in advance ([ZIP, 5.0 MB](https://docs.google.com/uc?export=download&id=0B7eVloLJJjtbUUxPT2hjQmR2UTg))
 * **Dublin:** 5 drivers; 100 requests; time distribution with peak/off-peak hours; spatial distribution based on city center locations; announced 30 minutes in advance ([ZIP, 7.2 MB](https://docs.google.com/uc?export=download&id=0B7eVloLJJjtbZV9mNUhIVHdpY3M))
 * **Prague:** 50 drivers; 100 requests; time distribution with peak/off-peak hours; spatial distribution based on city center locations; announced 30 minutes in advance ([ZIP, 27.3 MB](https://docs.google.com/uc?export=download&id=0B7eVloLJJjtbS3NKUzBtOWtjbWc))
