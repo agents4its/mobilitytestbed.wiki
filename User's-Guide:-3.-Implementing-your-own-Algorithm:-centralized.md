@@ -25,6 +25,7 @@ Let us now explain the source code in detail and describe individual classes and
 
 ```java
 public void processNewRequest(Request request) {
+
      // print out the request for debugging purposes
      LOGGER.info("Request: ["
           + utils.toHoursAndMinutes(request.getTimeWindow().getEarliestDeparture()) + "] from "
