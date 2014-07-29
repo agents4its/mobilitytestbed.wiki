@@ -91,7 +91,7 @@ If we discover that we have 0 free taxis, we send the _request rejection_ to the
 
 Now we can loop over all the free taxi drivers and skip those, who don't satisfy some basic conditions. First, we request a **TestbedVehicle** object representing the vehicle of this driver by calling the _getEntityById()_ function of the _vehicleStorage_ object (this object serves basically only this purpose).
 
-To check the vehicle's capacity, we use the **getCapacity()** function. Other useful functions of the TestbedVehicle class are **getId()** and **getVehicleEquipements()** . We use this last one to check if the vehicle satisfies all the special requirements of the passenger.
+To check the vehicle's capacity, we use the `getCapacity()` function. Other useful functions of the TestbedVehicle class are `getId()` and `getVehicleEquipements()` . We use this last one to check if the vehicle satisfies all the special requirements of the passenger.
 
         
 ```java
@@ -105,7 +105,7 @@ To check the vehicle's capacity, we use the **getCapacity()** function. Other us
          if (pickUpTime <= request.getTimeWindow().getLatestDeparture()) {
 ```
 
-Next, we want to compute when this driver can get from his current position to the passenger. To do this, we call the **computeDrivingTime()** function of Utils class, which returns the amount of time needed for that trip and add this value to the current in-simulation timestamp obtained by the **getCurrentTime()** function. This gives us the estimation of the earliest time when the driver can pick the passenger up. If this estimated time is earlier than requested latest departure, it means that this driver is close enough to the passenger, and therefore suitable for the request. Note that the computeDrivingTime() function calls the pathfinding algorithm, so it can be a bit slow when called for long distances. Use it with caution.
+Next, we want to compute when this driver can get from his current position to the passenger. To do this, we call the `computeDrivingTime()` function of Utils class, which returns the amount of time needed for that trip and add this value to the current in-simulation timestamp obtained by the `getCurrentTime()` function. This gives us the estimation of the earliest time when the driver can pick the passenger up. If this estimated time is earlier than requested latest departure, it means that this driver is close enough to the passenger, and therefore suitable for the request. Note that the `computeDrivingTime()` function calls the pathfinding algorithm, so it can be a bit slow when called for long distances. Use it with caution.
 
 
 ```java
@@ -119,7 +119,7 @@ Next, we want to compute when this driver can get from his current position to t
                   request.getFromNode(), request.getToNode());
 ```
 
-Now that we know that this driver can get to the passenger in time, we need to plan the exact drive path for him. This drive path will consist of two trips - trip to the passenger and a trip from the passenger to his destination. We can get those two trips by calling the **planTrip(vehicleId, originNodeId, destinationNodeId)** function of the Utils class. The _vehicleId_ parameter points to driver's vehicle and is needed for our pathfinding algorithm. Two remaining parameters correspond to origin and destination positions for this trip. To obtain the current position of our driver, we call the **getCurrentPositionByNodeId()** function of the positionQuery object. This object provides a series of functions used to localize various entities within the simulation.
+Now that we know that this driver can get to the passenger in time, we need to plan the exact drive path for him. This drive path will consist of two trips - trip to the passenger and a trip from the passenger to his destination. We can get those two trips by calling the `planTrip(vehicleId, originNodeId, destinationNodeId)` function of the Utils class. The _vehicleId_ parameter points to driver's vehicle and is needed for our pathfinding algorithm. Two remaining parameters correspond to origin and destination positions for this trip. To obtain the current position of our driver, we call the `getCurrentPositionByNodeId()` function of the positionQuery object. This object provides a series of functions used to localize various entities within the simulation.
 
 ```java
              // concatenate those two trips into a drivePath for the driver
@@ -156,7 +156,7 @@ Once we have these two trips, we verify each of them (they need to be != null an
 ```
             
 
-We now have the complete detailed drive path for the driver. However, before we can send him out, we need to tell him where he should pick up and drop off which passengers. For this, we need to construct a **pickUpAndDropOffMap** hashmap. It maps the trip nodes to **PassengersInAndOutPair** objects. Each PassengersInAndOutPair merely specifies the set of passengers that need to be picked up and another set of passengers that need to be dropped off on one specific node. In this example case we only transport one passenger at a time, so the PassengersIndAndOutPair object will always contain only one passenger ID.
+We now have the complete detailed drive path for the driver. However, before we can send him out, we need to tell him where he should pick up and drop off which passengers. For this, we need to construct a `pickUpAndDropOffMap` hashmap. It maps the trip nodes to **PassengersInAndOutPair** objects. Each PassengersInAndOutPair merely specifies the set of passengers that need to be picked up and another set of passengers that need to be dropped off on one specific node. In this example case we only transport one passenger at a time, so the PassengersIndAndOutPair object will always contain only one passenger ID.
 
 ```java
              // send the driver on this path
@@ -171,7 +171,7 @@ We now have the complete detailed drive path for the driver. However, before we 
              taxiModel.setTaxiBusy(taxiVehicle.getId());
 ```
 
-Finally, we insert the _drive path_ and the _pickup/drop-off map_ into a newly created **TripPlan** object and send it to the driver. TripPlan object represents the complete instructions for the driver. We send it to him using the **sendMessageDispatcherSendsOutTaxi()** function. We also need to let the passenger know that we accepted his request and that he needs to wait for the particular car to pick him up. We do this by **sendMessageDispatcherAcceptsRequest()** function. Also, we need to flag this driver as "busy", so we don't consider him available for future requests (until he finishes his new trip plan).
+Finally, we insert the _drive path_ and the _pickup/drop-off map_ into a newly created **TripPlan** object and send it to the driver. TripPlan object represents the complete instructions for the driver. We send it to him using the `sendMessageDispatcherSendsOutTaxi()` function. We also need to let the passenger know that we accepted his request and that he needs to wait for the particular car to pick him up. We do this by `sendMessageDispatcherAcceptsRequest()` function. Also, we need to flag this driver as "busy", so we don't consider him available for future requests (until he finishes his new trip plan).
 
 ```java
              // print some debug information
@@ -184,7 +184,7 @@ Finally, we insert the _drive path_ and the _pickup/drop-off map_ into a newly c
      }
 ```
 
-In case we finish looping over the free drivers without finding anyone suitable for this request, we need to sent a request rejection to the passenger. We do this simply by calling the **sendRequestReject()** function.
+In case we finish looping over the free drivers without finding anyone suitable for this request, we need to sent a request rejection to the passenger. We do this simply by calling the `sendRequestReject()` function.
 
 ```java
      sendRequestReject(request.getPassengerId(), request);
