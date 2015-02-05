@@ -5,7 +5,7 @@ After performing the steps from [User's Guide part 1](https://github.com/agents4
 [ [[https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide1.png|frame|float|align=right|width=120px]] ](https://raw.github.com/agents4its/mobilitytestbed/screenshots/usersGuide1.png)
 * To run the simulation with Centralized control mechanism and default settings, just browse the **CentralizedExample** project in Eclipse project explorer (left side of the screen), locate the **Main.java** file in the **cz.agents.agentpolis.darptestbedvisio** package, open it and **press Ctrl+F11**. 
 
-By doing this, you will run a simulation on a small benchmark scenario ( **hague_20_drivers** ), using the example **centralized** conrol mechanism, which is implemented by the following class in the **CentralizedExample** project: **DispatchingLogicExample.java** (located in the cz.agents.agentpolis.darptestbed.simmodel.agent.dispatching.logic package)
+By doing this, you will run a simulation on a small benchmark scenario ( **hague_20_drivers** ), using the example **centralized** control mechanism, which is implemented by the following class in the **CentralizedExample** project: **DispatchingLogicExample.java** (located in the cz.agents.agentpolis.darptestbed.simmodel.agent.dispatching.logic package)
 
 You will learn how to implement your own control mechanisms in following parts of this User's Guide.
 
