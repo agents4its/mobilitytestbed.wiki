@@ -193,5 +193,7 @@ In case we finish looping over the free drivers without finding anyone suitable 
   }
 ```
 
+Learn also how to implement your own decentralized coordination algorithm in [User's Guide part 4](https://github.com/agents4its/mobilitytestbed/wiki/User%27s-Guide:-4.-Implementing-your-own-Algorithm:-decentralized).
+
 [![Analytics](https://ga-beacon.appspot.com/UA-1173979-12/mobilitytestbed/wiki/usersGuide3?pixel)](https://github.com/igrigorik/ga-beacon)
 
